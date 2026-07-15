@@ -1,0 +1,8 @@
+<div class="card@@if(context.customClass){ @@customClass}">
+  <img src="@@img" alt="@@alt" class="card__img" @@if(context.imgHeight){height="@@imgHeight"}>
+  <div class="card__body">
+    <h3 class="card__title">@@title</h3>
+    <p class="card__text">@@text</p>
+    @@if(context.link){<a href="@@link" class="card__link">@@linkText</a>}
+  </div>
+</div>

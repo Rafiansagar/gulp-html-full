@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <title>Elentix</title>
+        <!-- favicon -->
+        <link rel="shortcut icon" type="image/x-icon" href="assets/images/fav.png">
+        <!-- RS Layouts css -->
+        <link href="assets/css/rs-layouts.css" rel="stylesheet">
+        <!-- owl.carousel css link -->
+        <link href="assets/css/owl.carousel.css" rel="stylesheet">
+        <!-- animated css -->
+        <link href="assets/css/animate.css" rel="stylesheet">
+        <!-- rs-spacing css -->
+        <link href="assets/css/rs-spacing.css" rel="stylesheet">
+        <!-- style css file -->
+        <link rel="stylesheet" href="assets/css/main.min.css">
+        <!-- responsive css -->
+        <link href="assets/css/responsive.css" rel="stylesheet">
+    </head>
+    <body>
+        @@include('partials/layout/header.html')
+
+        <main>
+            @@include('components/section-heading.html', {
+                "title": "Welcome",
+                "subtitle": "Elentix landing page"
+            })
+
+            @@include('components/card.html', {
+                "img": "assets/images/placeholder.jpg",
+                "alt": "Item 1",
+                "title": "Card One",
+                "text": "Description here",
+                "link": "/page1",
+                "linkText": "Learn more"
+            })
+
+            @@include('components/button.html', {
+                "href": "/contact",
+                "type": "primary",
+                "text": "Get Started"
+            })
+        </main>
+
+        @@include('partials/layout/footer.html')
+
+        <script src="assets/js/main.min.js"></script>
+    </body>
+</html>
