@@ -11,10 +11,10 @@ const htmlBeautify = require('gulp-html-beautify');
 const { deleteSync } = require('del');
 
 const paths = {
-  scss: { src: 'src/assets/scss/**/*.scss', dest: 'assets/css' },
-  js: { src: 'src/assets/js/**/*.js', dest: 'assets/js' },
+  scss: { src: 'src/scss/**/*.scss', dest: 'assets/css' },
+  js: { src: 'src/js/**/*.js', dest: 'assets/js' },
   html: { src: ['src/**/*.html', '!src/partials/**', '!src/components/**'], dest: '.' },
-  assets: { src: 'src/assets/{fonts,images,vendors}/**/*', dest: 'assets' },
+  assets: { src: 'src/{fonts,images,vendors}/**/*', dest: 'assets' },
 };
 
 function scss() {
