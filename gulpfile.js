@@ -1,7 +1,6 @@
 const gulp = require('gulp');
 const sass = require('gulp-sass')(require('sass'));
 const autoprefixer = require('gulp-autoprefixer');
-const sourcemaps = require('gulp-sourcemaps');
 const cleanCSS = require('gulp-clean-css');
 const babel = require('gulp-babel');
 const concat = require('gulp-concat');
@@ -20,22 +19,18 @@ const paths = {
 
 function scss() {
   return gulp.src(paths.scss.src)
-    .pipe(sourcemaps.init())
     .pipe(sass().on('error', sass.logError))
     .pipe(autoprefixer())
     .pipe(cleanCSS())
     .pipe(rename({ extname: '.min.css' }))
-    .pipe(sourcemaps.write('.'))
     .pipe(gulp.dest(paths.scss.dest));
 }
 
 function js() {
   return gulp.src(paths.js.src)
-    .pipe(sourcemaps.init())
     .pipe(babel({ presets: ['@babel/env'] }))
     .pipe(concat('main.min.js'))
     .pipe(uglify())
-    .pipe(sourcemaps.write('.'))
     .pipe(gulp.dest(paths.js.dest));
 }
 

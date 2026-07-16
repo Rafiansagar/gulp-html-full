@@ -1,5 +1,5 @@
 .git/
 node_modules/
-assets/
+/assets/
 .DS_Store
 package-lock.json
