@@ -47,7 +47,7 @@ function clean(cb) {
 }
 
 function copyAssets() {
-  return gulp.src(paths.assets.src)
+  return gulp.src(paths.assets.src, { encoding: false })
     .pipe(gulp.dest(paths.assets.dest));
 }
 
