@@ -1,0 +1,15 @@
+<div class="@@if(context.column){ @@column}">
+    <div class="feature-card@@if(context.customClass){ @@customClass}">
+        @@if(context.img || context.icon){
+            <div class="icon-wrapper">
+                @@if(context.img){
+                    <img src="@@img" alt="">
+                }
+                @@if(context.icon){
+                    @@icon
+                }
+            </div>
+        }
+        <h4 class="title mb-0">@@title</h4>
+    </div>
+</div>

@@ -1,3 +1,4 @@
 @use 'variables';
 @use 'utils';
-@use 'header';
+@use 'layout/header';
+@use 'components/feature-card';

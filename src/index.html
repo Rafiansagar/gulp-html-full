@@ -8,14 +8,10 @@
     <body>
         @@include('partials/layout/header.html')
         @@include('partials/sections/banner.html')
+        @@include('partials/sections/feature.html')
         
-        <main>
-            @@include('components/section-heading.html', {
-                "title": "Welcome",
-                "subtitle": "Elentix landing page"
-            })
-
-            @@include('components/card.html', {
+        <!-- <main>
+            @@include('partials/components/feature-card.html', {
                 "img": "assets/images/placeholder.jpg",
                 "alt": "Item 1",
                 "title": "Card One",
@@ -24,12 +20,12 @@
                 "linkText": "Learn more"
             })
 
-            @@include('components/button.html', {
+            @@include('partials/components/button.html', {
                 "href": "/contact",
                 "type": "primary",
                 "text": "Get Started"
             })
-        </main>
+        </main> -->
 
         @@include('partials/layout/footer.html')
         @@include('partials/shared/footer-scripts.html')
